@@ -48,7 +48,7 @@ Completed net revenue grew **+21.2% YoY** (+$180.4K), driven mainly by **order v
 * **Summer Peak (May–Aug):** Mid-year demand surged in 2025, led by June ($92.3K, +37.4%) and August ($91.5K, +46.1%).
 * **Troughs:** January–February and September remain consistently soft.
 
-![Wayfair Monthly Net Merchandise Revenue](chart1_monthly_revenue.png)
+![Wayfair Monthly Net Merchandise Revenue](Chart1_Monthly_Revenue.png)
 
 ---
 
@@ -68,9 +68,9 @@ Completed net revenue grew **+21.2% YoY** (+$180.4K), driven mainly by **order v
 * **Top-selling products by revenue:** Cotton Patio Chair ($67.0K), Classic Dining Chair Pair ($52.0K), Coastal Picture Frame Set ($44.2K), Ceramic Quilt ($41.4K), and Bamboo Nightstand ($41.4K).
 * **Seasonal Mix:** **Outdoor** surges from **2.2%** of revenue in January to **29.7% in June**; **Decor** climbs from **9.6%** in July to **24.0% in December**.
 
-![Category Revenue](chart2_category_revenue.png)
-![Seasonal Mix](chart3_seasonal_mix.png)
-![Return & Cancel Rates vs AOV](chart4_returns_aov.png)
+![Category Revenue](Chart2_Category_Revenue.png)
+![Seasonal Mix](Chart3_Seasonal_Mix.png)
+![Return & Cancel Rates vs AOV](Chart4_Returns_Aov.png)
 
 ---
 
