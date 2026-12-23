@@ -1,6 +1,6 @@
 # Wayfair E-Commerce Sales Review (2024–2025)
 
-An end-to-end data cleaning, exploratory analysis, and executive sales review of two years of Wayfair online store orders (`2024`–`2025`) prepared to support next year's planning.
+Analyzing 9,207 unique orders (2024–2025), Wayfair generated $1.88M in net merchandise revenue (+21.2% YoY) and expanded gross margin from 47.8% to 50.4%—while exposing an 11.7% Furniture return rate and +40.8% YoY growth in Storage.
 
 ## Repository Structure
 
